@@ -6,6 +6,7 @@ import { Register } from './pages/Register';
 import { StudentDashboard } from './pages/StudentDashboard';
 import { FacultyDashboard } from './pages/FacultyDashboard';
 import { AdminDashboard } from './pages/AdminDashboard';
+import ErrorBoundary from './components/ErrorBoundary';
 
 function AppContent() {
   const { user, profile, loading, connectionError } = useAuth();
@@ -46,12 +47,7 @@ function AppContent() {
       )}
     </div>
   );
-
-
-
 }
-
-import ErrorBoundary from './components/ErrorBoundary';
 
 function App() {
   return (
@@ -61,6 +57,6 @@ function App() {
       </ErrorBoundary>
     </AuthProvider>
   );
-} 
+}
 
 export default App;
